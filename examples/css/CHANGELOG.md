@@ -1,5 +1,11 @@
 # Changelog — Basic examples
 
+## v2.2.0
+
+**Release date**: 2026-11-30
+
+- Use `@silk-hq/components` `^0.11.0`.
+
 ## v2.1.0
 
 **Release date**: 2026-11-13
