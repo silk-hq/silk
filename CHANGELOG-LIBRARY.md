@@ -1,5 +1,11 @@
 # Changelog — Library
 
+## v0.11.0
+
+**Release date**: 2026-11-30
+
+- Silk now supports the browser versions released in the past four years: Chrome 108, Edge and Firefox 107, Safari 16.1 on macOS and iOS, Opera 93, Samsung Internet 19, and later. These oldest versions only change in minor releases, and the few features that need a newer browser are listed with what's missing without them: see [Compatibility](https://silkhq.com/docs/compatibility#browsers). The package's JavaScript is about 4% smaller and its CSS about 14% smaller (2–3% gzipped). It now uses optional chaining (`?.`) and nullish coalescing (`??`): a build tool that can't parse them, such as webpack 4, needs to transpile `@silk-hq/components`.
+
 ## v0.10.4
 
 **Release date**: 2026-11-25
